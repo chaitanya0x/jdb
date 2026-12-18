@@ -1,0 +1,6 @@
+{
+  "name": "JDB Bakery and Food Stall",
+  "description": "Freshly Baked. Beautifully Served. Online ordering, custom birthday cake designer, live order tracking, and store automation for JDB Bakery and Food Stall in Eluru, Andhra Pradesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
